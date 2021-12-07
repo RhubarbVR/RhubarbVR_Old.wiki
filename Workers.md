@@ -1,7 +1,7 @@
 # Workers
 Workers are the base class for creating synchronized objects.
 
-# Creating Your first Worker
+## Creating Your first Worker
 ``` csharp
 public class MySyncClass : Worker
 {
@@ -15,10 +15,17 @@ public class MySyncClass : Worker
     }
 }
 ```
-# Add Sync Values to your class
-Sync Objects
+## Add Sync Objects to your class
+
+
+* A type Requirement is Asset Type
+* V type Requirement is Value Type
+* R type is a Reference type of IWorldObjects And Workers
+* D type is a Delegate default is usually an Action
+
+***
 * [AssetRef(A)]("")
-* [Sync(T)]("")
+* [Sync(V)]("")
 * [SyncAbstractObjList(R)]("")
 * [SyncAssetRefList(A)]("")
 * [SyncDelegate(D)]("")
@@ -27,6 +34,7 @@ Sync Objects
 * [SyncRef(R)]("")
 * [SyncRefList(R)]("")
 * [SyncUserList]("")
-* [SyncValueList(T)]("")
-***
+* [SyncValueList(V)]("")
+
+### How To use Sync Objects
 
