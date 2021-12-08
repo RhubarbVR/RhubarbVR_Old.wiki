@@ -17,10 +17,10 @@ public class MySyncClass : Worker
 ```
 
 ## Values That Exist in workers
-* [World]("")
-* [Input]("")
-* [Logger]("")
-* [Engine]("")
+* [World]("https://github.com/RhubarbVR/RhubarbVR/wiki/World")
+* [Input]("https://github.com/RhubarbVR/RhubarbVR/wiki/Input")
+* [Logger]("https://github.com/RhubarbVR/RhubarbVR/wiki/Logger")
+* [Engine]("https://github.com/RhubarbVR/RhubarbVR/wiki/Engine")
 * DeltaSeconds - Is how long it took to render the last frame as a double is seconds
 * IsLoading - is true is still deserializing or still initializing
 
